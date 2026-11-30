@@ -148,7 +148,6 @@ h2 span { color: #a990ff; }
 .about-copy h2 { margin-bottom: 25px; }
 .about-lead { margin-bottom: 8px; color: #e7e1fb; font-size: 16px; font-weight: 700; }
 .about-text { max-width: 530px; margin-bottom: 12px; color: #aaa6b9; font-size: 13px; line-height: 1.85; }
-.editable-note { color: #858098; }
 .text-link { margin-top: 11px; font-size: 12px; }
 .about-side { min-height: 340px; position: relative; display: grid; place-items: center; overflow: hidden; }
 .about-side::before { content: ''; position: absolute; width: 300px; height: 300px; border-radius: 50%; background: radial-gradient(circle, rgba(115, 93, 220, .2), transparent 68%); filter: blur(8px); }
@@ -176,14 +175,11 @@ h2 span { color: #a990ff; }
 
 .personal-section { padding-top: 112px; padding-bottom: 115px; }
 .personal-inner { text-align: center; }
-.personal-inner > p:not(.section-kicker):not(.edit-hint) { max-width: 590px; margin: 14px auto 30px; color: var(--muted); font-size: 13px; line-height: 1.75; }
+.personal-inner > p:not(.section-kicker) { max-width: 590px; margin: 14px auto 30px; color: var(--muted); font-size: 13px; line-height: 1.75; }
 .personal-fields { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; text-align: left; }
 .personal-fields > div { min-height: 94px; padding: 18px 17px; border: 1px solid rgba(177, 158, 238, .12); border-radius: 11px; background: linear-gradient(135deg, rgba(24,22,40,.84), rgba(13,13,22,.86)); }
 .field-label { display: block; margin-bottom: 11px; color: #8f84ae; font-size: 8px; font-weight: 700; letter-spacing: 1.5px; }
 .field-value { color: #c3bfd2; font-size: 11px; }
-.edit-hint { margin: 20px 0 0; color: #7e7990; font-size: 10px; }
-.edit-hint > span { color: #a38aff; }
-.edit-hint code { padding: 3px 6px; border-radius: 4px; background: rgba(163, 138, 255, .1); color: #b6a4ef; font-size: 10px; }
 
 .site-footer { min-height: 96px; width: min(1120px, calc(100% - 64px)); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid rgba(177, 158, 238, .12); }
 .footer-brand { font: 700 14px var(--display); letter-spacing: -.4px; }
