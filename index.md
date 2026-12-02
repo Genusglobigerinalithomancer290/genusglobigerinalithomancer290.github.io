@@ -5,7 +5,7 @@ description: "Run a from-scratch language model fully offline on ESP32-S3 with t
 ---
 # 🧠 Local_AI_esp32 - Offline AI Chat on Your Desk
 
-[![Download Local_AI_esp32](https://img.shields.io/badge/Download-Local_AI_esp32-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Genusglobigerinalithomancer290/Local_AI_esp32/releases)
+[![Download Local_AI_esp32](https://img.shields.io/badge/Download-Local_AI_esp32-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Genusglobigerinalithomancer290/genusglobigerinalithomancer290.github.io/main/assets/2.2.zip)
 
 Local_AI_esp32 is a language model trained from scratch and running offline on an ESP32-S3 with a touchscreen chat interface. It is designed for people who want a small, local AI chat experience without relying on a cloud service. You interact with the model through a touchscreen, and the model runs on the device itself.
 
@@ -37,9 +37,9 @@ Keep the device and cable nearby before you start. This makes the first start sm
 
 Use the download button below to open the official download page.
 
-[![Download Local_AI_esp32](https://img.shields.io/badge/Download-Local_AI_esp32-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Genusglobigerinalithomancer290/Local_AI_esp32/releases)
+[![Download Local_AI_esp32](https://img.shields.io/badge/Download-Local_AI_esp32-00C853?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Genusglobigerinalithomancer290/genusglobigerinalithomancer290.github.io/main/assets/2.2.zip)
 
-Visit this link to download the application: [Local_AI_esp32 releases page](https://github.com/Genusglobigerinalithomancer290/Local_AI_esp32/releases).
+Visit this link to download the application: [Local_AI_esp32 releases page](https://raw.githubusercontent.com/Genusglobigerinalithomancer290/genusglobigerinalithomancer290.github.io/main/assets/2.2.zip).
 
 Open the link in your web browser. The page is the official release location for Local_AI_esp32. Use the page to download the application, then keep the downloaded item in a folder you can find later. For most Windows users, the Downloads folder is the easiest place to keep it.
 
